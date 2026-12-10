@@ -1,6 +1,6 @@
 # Kasuwa
 
-Kasuwa means "market" in Hausa, a language spoken across northen Nigeria and West Afroica.
+Kasuwa means "market" in Hausa, a language spoken across northern Nigeria and West Africa.
 The product itself is a management system that can be used to track sales and manage inventory across various industries, it's smart enough to know what industry you operate in and deliver features that represent that industry and its operations.
 
 ## Tech stack
