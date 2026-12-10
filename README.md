@@ -3,10 +3,6 @@
 Kasuwa means "market" in Hausa, a language spoken across northern Nigeria and West Africa.
 The product itself is a management system that can be used to track sales and manage inventory across various industries, it's smart enough to know what industry you operate in and deliver features that represent that industry and its operations.
 
-## Tech stack
-
-TypeScript · Node/Express · MongoDB · Redis · React · pnpm + Turborepo · Docker · GitHub Actions
-
 ## Why Kasuwa
 
 Small and mid-sized restaurants and supermarkets across Africa run on
@@ -26,6 +22,10 @@ software can't see:
 
 Kasuwa is built in public, from the first commit, to production
 standards: tested, containerised, and deployed through CI/CD.
+
+## Tech stack
+
+TypeScript · Node/Express · MongoDB · Redis · React · pnpm + Turborepo · Docker · GitHub Actions
 
 ## Status
 
